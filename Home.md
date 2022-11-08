@@ -1,7 +1,7 @@
 # PRV
 ### Paper Reference Visualization 
 
-논문 레퍼런스 시각화 사이트
+논문 검색 & 레퍼런스 시각화 사이트
 
 ## 팀원
 - J053 김준엽
