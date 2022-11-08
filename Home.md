@@ -10,10 +10,10 @@
   <th>J143</th>
   <th>J205</th>
   <tr>
-    <td><img src="https://avatars.githubusercontent.com/u/53340295?v=4" width="200" height="200"/></td>
-    <td><img src="https://avatars.githubusercontent.com/u/50133823?v=4" width="200" height="200"/></td>
-    <td><img src="https://avatars.githubusercontent.com/u/25934842?v=4" width="200" height="200"/></td>
-    <td><img src="https://avatars.githubusercontent.com/u/30085476?v=4" width="200" height="200"/></td>
+    <td><img src="https://avatars.githubusercontent.com/u/53340295?v=4" width="180" height="180"/></td>
+    <td><img src="https://avatars.githubusercontent.com/u/50133823?v=4" width="180" height="180"/></td>
+    <td><img src="https://avatars.githubusercontent.com/u/25934842?v=4" width="180" height="180"/></td>
+    <td><img src="https://avatars.githubusercontent.com/u/30085476?v=4" width="180" height="180"/></td>
   </tr>
   <tr>
     <td><a href="https://github.com/JunYupK">김준엽</a></td>
