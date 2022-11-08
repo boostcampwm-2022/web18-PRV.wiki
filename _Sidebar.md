@@ -4,4 +4,3 @@
 ## Project
 📙 [기획서](https://www.figma.com/file/LNDPFs83JIc4WphSljZDZC/22.11.09.?node-id=2%3A2)
 ## 회의록
-[Week1](https://github.com/boostcampwm-2022/web18-PRV.wiki.git)
