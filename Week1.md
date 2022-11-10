@@ -30,3 +30,16 @@
 => config설정? node 설정 custom, D3.js + custom라이브러리 => 라이브러리? 의존성 주입 단 react와는 분리가 되어야함.
 처음부터 라이브러리를 만들자! => 라이브러리화를 의식하면서 코딩을 해보자? 
 => 마스터클래스를 참고하여 backlog 작성 예정
+
+## Day4 (Online)
+- docker + K8s?  docker + jenkins? CI/CD 관련 학습 필요
+- CI/CD 먼저?  프로젝트 마치고 docker로 감싸서 올려버리기
+- webpack? CRA vs Custom (alias, plugin) nest backend >> 개발환경 설정은 out (확실히 무겁긴 하다.)
+- docker container > jenkins 
+> k8s >> target 
+
+- 세부 기획서 디자인 마무리 (오전)
+- 문서 기획서가 필요할 것 같다. => 문서 기획서 작성 (오후)
+- 미팅 (멘토님)
+- backlog 작성 => 주차별 계획은 대강 나올 것 같다. (오후)
+- 오늘 할 개발 환경 설정 => eslint, prettier, webpack, nest.js (오후)
