@@ -6,3 +6,6 @@
 - 🧾 [백로그](https://docs.google.com/spreadsheets/d/1lEqKvcZAcTUwfhtc-d1KJNiGFCfRrY-ecmRTnCguOjc/edit#gid=0)
 ## 회의록
 - 📋 [Week1](https://github.com/boostcampwm-2022/web18-PRV/wiki/Week1)
+- 📋 Week2
+- 📋 Week2
+- 📋 Week2
