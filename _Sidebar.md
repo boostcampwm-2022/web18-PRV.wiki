@@ -7,5 +7,7 @@
 ## 회의록
 - 📋 [Week1](https://github.com/boostcampwm-2022/web18-PRV/wiki/Week1)
 - 📋 Week2
-- 📋 Week2
-- 📋 Week2
+- 📋 Week3
+- 📋 Week4
+- 📋 Week5
+- 📋 Week6
