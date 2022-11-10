@@ -4,6 +4,7 @@
 ## Project
 - 📙 [기획서](https://www.figma.com/file/LNDPFs83JIc4WphSljZDZC/22.11.09.?node-id=2%3A2)
 - 🧾 [백로그](https://docs.google.com/spreadsheets/d/1lEqKvcZAcTUwfhtc-d1KJNiGFCfRrY-ecmRTnCguOjc/edit#gid=0)
+- 📒 [설계서](https://docs.google.com/document/d/1YtEg8QIbOBtADLKd-d0iiFEHV9l-HGS1FuYiiowdghQ/edit#heading=h.uc6gb05solmi)
 ## 회의록
 - 📋 [Week1](https://github.com/boostcampwm-2022/web18-PRV/wiki/Week1)
 - 📋 Week2
