@@ -1,6 +1,7 @@
 ## [Home](https://github.com/boostcampwm-2022/web18-PRV/wiki)
 ## Rule
 - 🐣 [그라운드 룰](https://github.com/boostcampwm-2022/web18-PRV/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
+- ⚖️ [개발 방식](https://github.com/boostcampwm-2022/web18-PRV/wiki/%EA%B0%9C%EB%B0%9C-%EB%B0%A9%EC%8B%9D)
 ## Project
 - 📙 [기획서](https://www.figma.com/file/LNDPFs83JIc4WphSljZDZC/22.11.09.?node-id=2%3A2)
 - 🧾 [백로그](https://docs.google.com/spreadsheets/d/1lEqKvcZAcTUwfhtc-d1KJNiGFCfRrY-ecmRTnCguOjc/edit#gid=0)
