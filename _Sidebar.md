@@ -8,7 +8,7 @@
 - 📒 [설계서](https://docs.google.com/document/d/1YtEg8QIbOBtADLKd-d0iiFEHV9l-HGS1FuYiiowdghQ/edit#heading=h.uc6gb05solmi)
 ## 회의록
 - 📋 [Week1](https://github.com/boostcampwm-2022/web18-PRV/wiki/Week1)
-- 📋 Week2
+- 📋 [Week2](https://github.com/boostcampwm-2022/web18-PRV/wiki/Week2)
 - 📋 Week3
 - 📋 Week4
 - 📋 Week5
