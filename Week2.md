@@ -22,7 +22,7 @@
 - Day6 개발 dev 브랜치로 merge
 - 리뷰 사항 수정
 - 배포 서버 redis 설치 및 설정
-- 용어 통일 keywordRanking , autoCompleted, search
-- 이후 FE는 목업 데이터로 인기검색어 및 연관검색어 dropdown 작업 예정
+- 용어 통일 keywordRanking(인기검색어) , autoCompleted(자동완성), search
+- 이후 FE는 목업 데이터로 인기검색어 및 자동완성 dropdown 작업 예정
 - BE는 연관 검색어 api 개발 예정
 
