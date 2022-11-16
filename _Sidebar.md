@@ -14,3 +14,5 @@
 - 📋 Week4
 - 📋 Week5
 - 📋 Week6
+## 개발일지
+- 🔨 [NCP Container Registry를 활용하여 CI/CD 환경 구축하기](https://insidious-abacus-0a9.notion.site/NCP-Container-Registry-CI-CD-6f9b090e15e6479f814ebd735ad41e83)
