@@ -4,7 +4,7 @@
 - 총 3개의 페이지로 구성 : 메인, 검색결과, 상세정보 + **시각화**
 https://www.figma.com/file/LNDPFs83JIc4WphSljZDZC/22.11.09.?node-id=2%3A2&t=kz1AHN2tlHi8Jgr3-0
 
-## 이번 주 목표
+## 이번 주 목표 
 - 배포자동화, 데이터 목업, 메인페이지 (검색어 자동완성, 검색기록 , 인기검색어) 구현
 
 => 처음 설계했던 목표들은 다 했다.
@@ -15,17 +15,14 @@ But... 설계시 생각지 못한 예외상황, 로딩바 등 정의하지 않�
 
 우리가 애자일하게 진행하자! 라고 굳이 정한건 아니었지만 당연한듯 그렇게 하게되었다..
 
-## 개발 환경 / 과정
+## 개발 현황
 ### FE
-- 기술스택 : React, ts, Styled component, d3
 - 메인페이지 개발
 
 ### BE
-- 기술스택 : Nest, ts, Redis, MongoDB
 - 인기검색어, 자동완성 검색어 api 개발
 
 ### DevOps
-- Docker, github actions
 - CI/CD로 dev server 배포하여 test 환경 구축
 
 ## 기능 시연
