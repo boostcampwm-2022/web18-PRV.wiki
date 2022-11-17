@@ -2,6 +2,7 @@
 - PRV : Paper Reference Visualization. 논문간 인용관계 시각화 툴.
 - 선정이유 : 데이터 시각화 + 대용량 트래픽을 다루는 기술적 챌린지를 고려.
 - 총 3개의 페이지로 구성 : 메인, 검색결과, 상세정보 + **시각화**
+https://www.figma.com/file/LNDPFs83JIc4WphSljZDZC/22.11.09.?node-id=2%3A2&t=kz1AHN2tlHi8Jgr3-0
 
 ## 이번 주 목표
 - 배포자동화, 데이터 목업, 메인페이지 (검색어 자동완성, 검색기록 , 인기검색어) 구현
