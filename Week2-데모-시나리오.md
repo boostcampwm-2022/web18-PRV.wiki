@@ -21,7 +21,7 @@ But... 설계시 생각지 못한 예외상황, 로딩바 등 정의하지 않�
 - 메인페이지 개발
 
 ### BE
-- 기술스택 : Nest, ts, Redis
+- 기술스택 : Nest, ts, Redis, MongoDB
 - 인기검색어, 자동완성 검색어 api 개발
 
 ### DevOps
