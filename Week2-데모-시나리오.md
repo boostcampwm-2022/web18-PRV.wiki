@@ -31,3 +31,5 @@
 ![데모-인기검색어](https://user-images.githubusercontent.com/50133823/202405929-67e96eae-33ed-446a-9131-d40bf346c1ab.gif)
 ### 최근검색어
 ![데모-최근검색어](https://user-images.githubusercontent.com/50133823/202405974-e09376d8-2480-496b-a520-d9ac84d19fe2.gif)
+### 자동완성 검색어
+https://app.birdeatsbug.com/workspaces/9f64d07b-43bf-46fc-9654-00b047a941c6/collections/c4261afc-d5dc-4e1a-91df-c7eec2bc3ae0/sessions/DXT3ppSGDDIbFlJKLY2DB2XxGZTbCudSn-fkWUhje1dQ?networkPane=active
