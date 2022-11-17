@@ -23,3 +23,5 @@
 ### BE
 - 기술스택 : Nest, Redis, Docker, github actions
 - CI/CD로 dev server 배포하여 test 환경 구축
+
+## 시연 영상
