@@ -37,3 +37,12 @@
 - 연관검색어 api call >> BE cross API call >> response FE >> 비동기적으로 BE  Cross API DB에 저장 가능? >> 연관검색어 api콜이 또 온다 (가능)
 - 검색어 dropdown 을 어떻게 구성해야하는가? (기존의 5개) 다시 원상태로
 - 연관검색어 api 호출 기준 => 2글자 단위로 => debounce로 해결 가능
+
+#Day9 (Online)
+- ranking system 10개 이상 return하는 현상 발생 (fix 예정)
+- auto complete 특정 키워드 api 요청시 status 500 발생 (ex. highlight)
+- redis 주기적으로 초기화 됨 (설정 한 적 없음)
+- 인기 검색어 펼쳤다가 접으면 슬라이드 초기화 (fix 예정)
+- 테스트 코드 테스명은 한글로 하는 걸로
+- 별이 생각보다 실물이 별로다. => 이쁘게 바꿔보자. (이쁘다)
+- 랜덤으로 별을 반짝반짝 거리게 하는 모습이 훨씬 이쁘지만 프레임 드랍이 발생한다. => 이후 개선사항 적용 예정
