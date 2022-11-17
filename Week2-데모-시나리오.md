@@ -33,3 +33,5 @@
 ![데모-최근검색어](https://user-images.githubusercontent.com/50133823/202405974-e09376d8-2480-496b-a520-d9ac84d19fe2.gif)
 ### 자동완성 검색어
 https://app.birdeatsbug.com/workspaces/9f64d07b-43bf-46fc-9654-00b047a941c6/collections/c4261afc-d5dc-4e1a-91df-c7eec2bc3ae0/sessions/DXT3ppSGDDIbFlJKLY2DB2XxGZTbCudSn-fkWUhje1dQ?networkPane=active
+### 로딩 스피너
+![ezgif-4-4579f310e5](https://user-images.githubusercontent.com/30085476/202493858-aabc572e-f5f6-4b96-9ea7-3ce24a3551e3.gif)
