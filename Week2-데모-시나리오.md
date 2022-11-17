@@ -49,4 +49,4 @@ But... 설계시 생각지 못한 예외상황, 로딩바 등 정의하지 않�
 ### 자동완성 검색어
 https://app.birdeatsbug.com/workspaces/9f64d07b-43bf-46fc-9654-00b047a941c6/collections/c4261afc-d5dc-4e1a-91df-c7eec2bc3ae0/sessions/DXT3ppSGDDIbFlJKLY2DB2XxGZTbCudSn-fkWUhje1dQ?networkPane=active
 ### 로딩 스피너
-![ezgif-4-4579f310e5](https://user-images.githubusercontent.com/30085476/202493858-aabc572e-f5f6-4b96-9ea7-3ce24a3551e3.gif)
+![ezgif-4-c4592bc08b](https://user-images.githubusercontent.com/30085476/202519274-f0a558a7-790a-4e07-bbf9-148b0f765f1f.gif)
