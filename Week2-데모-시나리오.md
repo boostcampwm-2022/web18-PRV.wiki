@@ -18,7 +18,7 @@
 ## 개발 환경 / 과정
 ### FE
 - 기술스택 : React, Styled component, axios
-- 
+- 메인페이지 개발 다수 완료
 
 ### BE
 - 기술스택 : Nest, Redis, Docker, github actions
