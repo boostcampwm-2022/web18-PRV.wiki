@@ -25,3 +25,9 @@
 - CI/CD로 dev server 배포하여 test 환경 구축
 
 ## 시연 영상
+### 메인페이지
+![데모-메인페이지](https://user-images.githubusercontent.com/50133823/202405853-7f8e6bb2-44e2-4ca8-8188-b356acdf3d2c.gif)
+### 인기검색어
+![데모-인기검색어](https://user-images.githubusercontent.com/50133823/202405929-67e96eae-33ed-446a-9131-d40bf346c1ab.gif)
+### 최근검색어
+![데모-최근검색어](https://user-images.githubusercontent.com/50133823/202405974-e09376d8-2480-496b-a520-d9ac84d19fe2.gif)
