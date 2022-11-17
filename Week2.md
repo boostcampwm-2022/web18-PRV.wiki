@@ -38,7 +38,7 @@
 - 검색어 dropdown 을 어떻게 구성해야하는가? (기존의 5개) 다시 원상태로
 - 연관검색어 api 호출 기준 => 2글자 단위로 => debounce로 해결 가능
 
-#Day9 (Online)
+# Day9 (Online)
 - ranking system 10개 이상 return하는 현상 발생 (fix 예정)
 - auto complete 특정 키워드 api 요청시 status 500 발생 (ex. highlight)
 - redis 주기적으로 초기화 됨 (설정 한 적 없음)
