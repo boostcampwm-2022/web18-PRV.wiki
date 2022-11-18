@@ -19,3 +19,5 @@
 - 🧨 [Redis 해킹당한 이야기](https://insidious-abacus-0a9.notion.site/Redis-2b531ecf576e4acd929c6f3e8a8fd181)
 ## 데모 시나리오
 - [Week2](https://github.com/boostcampwm-2022/web18-PRV/wiki/Week2-%EB%8D%B0%EB%AA%A8-%EC%8B%9C%EB%82%98%EB%A6%AC%EC%98%A4)
+## 팀회고
+- [Week2](https://github.com/boostcampwm-2022/web18-PRV/wiki/Week2-%ED%8C%80%ED%9A%8C%EA%B3%A0)
