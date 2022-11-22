@@ -19,6 +19,7 @@
 - 🧨 [Redis 해킹당한 이야기](https://insidious-abacus-0a9.notion.site/Redis-2b531ecf576e4acd929c6f3e8a8fd181)
 - 🌕 [d3로 달멍때리기](https://little-pea-732.notion.site/svg-d3-bbdf0c2339084b4f97bad82b0743b26a)
 - 🔨 [Redis로 인기검색어 만들기](https://velog.io/@top1506/Redis%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%9C-%EC%9D%B8%EA%B8%B0%EA%B2%80%EC%83%89%EC%96%B4-%EB%A7%8C%EB%93%A4%EA%B8%B0Nest-js)
+- ✏️ [react query 도입기](https://curse-flyingfish-d6b.notion.site/03d1b56f8640429db21ca0f010e7fd9a)
 ## 데모 시나리오
 - [Week2](https://github.com/boostcampwm-2022/web18-PRV/wiki/Week2-%EB%8D%B0%EB%AA%A8-%EC%8B%9C%EB%82%98%EB%A6%AC%EC%98%A4)
 ## 팀회고
