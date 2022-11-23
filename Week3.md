@@ -19,6 +19,18 @@
 - 이슈 => 사항 해결 예정
 - FE 검색결과 페이지 레이아웃 구성
 
+# Day13 (Online)
+- DOI 없는 논문이 거의 발견이 안됨 (무시 예정)
+=> index를 DOI로 client에서 사용
+- search, ranking 예외처리 (이거는 이후에)
+- elasticsearch << 쿼리 다듬기
+- elastic 예외처리
+- elastic 자동화 캐싱
+- SearchDto validation pipe 추가
+- 한 글자 이하에 대한 검색 시 FE, BE 같이 필터링
+- rows optional >> 처리 예정
+- highlight split 처리 예정
+- search data ref 횟수 누락 수정
 
 ## 데모 시나리오
 1. 메인페이지 인기검색어 클릭시 키워드 검색 페이지 이동
