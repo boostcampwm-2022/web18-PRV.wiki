@@ -32,6 +32,20 @@
 - highlight split 처리 예정
 - search data ref 횟수 누락 수정
 
+# Day14 (Online)
+- 검색 결과 페이지(완료)
+- 404page, 500page 만들기
+- FE 리팩토링
+- 엘라스틱서치 search 쿼리 로직 변경(깐깐하게)
+- 기술 공유
+- 검색결과 인용횟수 내림차순으로 변경 및 crossref api 요청 쿼리문 변경
+- offset > total-result일 경우, client에게 redirect 시킬 정보를 줘야한다. (error msg, bad request?)
+status
+- 400 bad request
+- 404 page not found
+- 408 request timeout
+- 504 gateway timeout
+
 ## 데모 시나리오
 1. 메인페이지 인기검색어 클릭시 키워드 검색 페이지 이동
 2. 최근검색어 클릭시 키워드 검색 페이지 이동
