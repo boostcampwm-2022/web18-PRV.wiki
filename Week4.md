@@ -22,9 +22,10 @@
 - 논문 상세 페이지 레이아웃 구성
 - use case 다이어그램 작성
 - 논문 상세 페이지 api 개발 (crossRef)
+- 데이터 시각화
 
 # 화
-- mockup 데이터로 데이터 시각화
+- 데이터 시각화
 - api swagger 작성
 - 에러 코드 처리(BE)
 - mongodb 연결
