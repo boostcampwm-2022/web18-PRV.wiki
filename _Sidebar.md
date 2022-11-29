@@ -20,6 +20,7 @@
 - 🌕 [d3로 달멍때리기](https://little-pea-732.notion.site/svg-d3-bbdf0c2339084b4f97bad82b0743b26a)
 - 🔨 [Redis로 인기검색어 만들기](https://velog.io/@top1506/Redis%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%9C-%EC%9D%B8%EA%B8%B0%EA%B2%80%EC%83%89%EC%96%B4-%EB%A7%8C%EB%93%A4%EA%B8%B0Nest-js)
 - ✏️ [react query 도입기](https://curse-flyingfish-d6b.notion.site/03d1b56f8640429db21ca0f010e7fd9a)
+- 🔮 [아름답게 데이터 불러오기 - Suspense와 ErrorBoundary](https://curse-flyingfish-d6b.notion.site/Suspense-ErrorBoundary-3bd0e99621694652a885a4ea2592c6f6)
 ## 데모 시나리오
 - [Week2](https://github.com/boostcampwm-2022/web18-PRV/wiki/Week2-%EB%8D%B0%EB%AA%A8-%EC%8B%9C%EB%82%98%EB%A6%AC%EC%98%A4)
 ## 팀회고
