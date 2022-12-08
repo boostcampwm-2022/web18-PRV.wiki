@@ -65,6 +65,16 @@
 - 그래프 자식 노드 추가 렌더링 시 노드끼리의 관계를 추가적으로 계산해야함
 
 # Day24(Online)
-- 멘토님이 찾아주신 오류 해결
 - unknown 최대한 제거하기
 - github action 마무리 설정
+
+## 해야하는 일
+- unknown 최대한 제거하기
+- title html 태그 포함 삭제 처리
+- author, title 길이 제한
+- FE overflow 처리
+- Author(s), published 대문자 처리
+- 이미 클릭한 노드를 클릭 시 좌측에 논문 정보 변경
+- hover한 노드의 주변 링크 bold 처리
+- about page는 노션 링크로 대체
+- footer email 추가 (카카오톡 오픈채널)
