@@ -78,3 +78,4 @@
 - hover한 노드의 주변 링크 bold 처리
 - about page는 노션 링크로 대체
 - footer email 추가 (카카오톡 오픈채널)
+- FE 환경변수 추가
