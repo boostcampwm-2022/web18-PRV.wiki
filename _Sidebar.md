@@ -15,14 +15,14 @@
 - 📋 [Week5](https://github.com/boostcampwm-2022/web18-PRV/wiki/Week5)
 - 📋 Week6
 ## 개발일지
-- 🔨 [NCP Container Registry를 활용하여 CI/CD 환경 구축하기](https://insidious-abacus-0a9.notion.site/NCP-Container-Registry-CI-CD-6f9b090e15e6479f814ebd735ad41e83)
-- 🧨 [Redis 해킹당한 이야기](https://insidious-abacus-0a9.notion.site/Redis-2b531ecf576e4acd929c6f3e8a8fd181)
+- 🔨 [NCP Container Registry를 활용하여 CI/CD 환경 구축하기](https://sungbin.dev/post/Github%20Actions%EB%A5%BC%20%EC%9D%B4%EC%9A%A9%ED%95%9C%20Google%20Cloud%20Run%20%EB%B0%B0%ED%8F%AC%20%EC%9E%90%EB%8F%99%ED%99%94)
+- 🧨 [Redis 해킹당한 이야기](https://sungbin.dev/post/Redis%20%ED%95%B4%ED%82%B9%EB%8B%B9%ED%95%9C%20%EC%9D%B4%EC%95%BC%EA%B8%B0)
 - 🌕 [d3로 달멍때리기](https://little-pea-732.notion.site/svg-d3-bbdf0c2339084b4f97bad82b0743b26a)
 - 🔨 [Redis로 인기검색어 만들기](https://velog.io/@top1506/Redis%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%9C-%EC%9D%B8%EA%B8%B0%EA%B2%80%EC%83%89%EC%96%B4-%EB%A7%8C%EB%93%A4%EA%B8%B0Nest-js)
 - ✏️ [react query 도입기](https://curse-flyingfish-d6b.notion.site/03d1b56f8640429db21ca0f010e7fd9a)
 - 🔮 [아름답게 데이터 불러오기 - Suspense와 ErrorBoundary](https://curse-flyingfish-d6b.notion.site/Suspense-ErrorBoundary-3bd0e99621694652a885a4ea2592c6f6)
 - 🎁 [내 다이어트보다 중요한 번들 다이어트](https://github.com/boostcampwm-2022/web18-PRV/wiki/%EB%B2%88%EB%93%A4-%EC%82%AC%EC%9D%B4%EC%A6%88-%EA%B2%BD%EB%9F%89%ED%99%94%EB%A5%BC-%EC%9C%84%ED%95%9C-%EC%8B%9C%EB%8F%84%EB%93%A4)
-- 💿 [Elasticsearch 데이터 백업하기](https://insidious-abacus-0a9.notion.site/Elasticsearch-9b0e142919df435f9a9bb246583f3ef5)
+- 💿 [Elasticsearch 데이터 백업하기](https://sungbin.dev/post/Elasticsearch%20%EB%B0%B1%EC%97%85%ED%95%98%EA%B8%B0%20(with%20Kibana))
 ## 데모 시나리오
 - [Week2](https://github.com/boostcampwm-2022/web18-PRV/wiki/Week2-%EB%8D%B0%EB%AA%A8-%EC%8B%9C%EB%82%98%EB%A6%AC%EC%98%A4)
 ## 팀회고
