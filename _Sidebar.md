@@ -15,7 +15,7 @@
 - 📋 [Week5](https://github.com/boostcampwm-2022/web18-PRV/wiki/Week5)
 - 📋 Week6
 ## 개발일지
-- 🔨 [NCP Container Registry를 활용하여 CI/CD 환경 구축하기](https://sungbin.dev/post/Github%20Actions%EB%A5%BC%20%EC%9D%B4%EC%9A%A9%ED%95%9C%20Google%20Cloud%20Run%20%EB%B0%B0%ED%8F%AC%20%EC%9E%90%EB%8F%99%ED%99%94)
+- 🔨 [NCP Container Registry를 활용하여 CI/CD 환경 구축하기](https://sungbin.dev/post/NCP%20Container%20Registry%EB%A5%BC%20%ED%99%9C%EC%9A%A9%ED%95%98%EC%97%AC%20CI%C2%B7CD%20%ED%99%98%EA%B2%BD%20%EA%B5%AC%EC%B6%95%ED%95%98%EA%B8%B0)
 - 🧨 [Redis 해킹당한 이야기](https://sungbin.dev/post/Redis%20%ED%95%B4%ED%82%B9%EB%8B%B9%ED%95%9C%20%EC%9D%B4%EC%95%BC%EA%B8%B0)
 - 🌕 [d3로 달멍때리기](https://little-pea-732.notion.site/svg-d3-bbdf0c2339084b4f97bad82b0743b26a)
 - 🔨 [Redis로 인기검색어 만들기](https://velog.io/@top1506/Redis%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%9C-%EC%9D%B8%EA%B8%B0%EA%B2%80%EC%83%89%EC%96%B4-%EB%A7%8C%EB%93%A4%EA%B8%B0Nest-js)
