@@ -23,6 +23,7 @@
 - 🔮 [아름답게 데이터 불러오기 - Suspense와 ErrorBoundary](https://curse-flyingfish-d6b.notion.site/Suspense-ErrorBoundary-3bd0e99621694652a885a4ea2592c6f6)
 - 🎁 [내 다이어트보다 중요한 번들 다이어트](https://github.com/boostcampwm-2022/web18-PRV/wiki/%EB%B2%88%EB%93%A4-%EC%82%AC%EC%9D%B4%EC%A6%88-%EA%B2%BD%EB%9F%89%ED%99%94%EB%A5%BC-%EC%9C%84%ED%95%9C-%EC%8B%9C%EB%8F%84%EB%93%A4)
 - 💿 [Elasticsearch 데이터 백업하기](https://sungbin.dev/post/Elasticsearch%20%EB%B0%B1%EC%97%85%ED%95%98%EA%B8%B0%20(with%20Kibana))
+-  :point_right:[야 너두 할 수 있어! GitHub Actions!](https://velog.io/@top1506/%EC%95%BC-%EB%84%88%EB%91%90-%ED%95%A0-%EC%88%98-%EC%9E%88%EC%96%B4-GitHub-Actions)
 ## 데모 시나리오
 - [Week2](https://github.com/boostcampwm-2022/web18-PRV/wiki/Week2-%EB%8D%B0%EB%AA%A8-%EC%8B%9C%EB%82%98%EB%A6%AC%EC%98%A4)
 ## 팀회고
