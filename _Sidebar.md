@@ -13,7 +13,7 @@
 - 📋 [Week3](https://github.com/boostcampwm-2022/web18-PRV/wiki/Week3)
 - 📋 [Week4](https://github.com/boostcampwm-2022/web18-PRV/wiki/Week4)
 - 📋 [Week5](https://github.com/boostcampwm-2022/web18-PRV/wiki/Week5)
-- 📋 Week6
+- 📋 [Week6](https://github.com/boostcampwm-2022/web18-PRV/wiki/Week6)
 ## 개발일지
 - 🔨 [NCP Container Registry를 활용하여 CI/CD 환경 구축하기](https://sungbin.dev/post/NCP%20Container%20Registry%EB%A5%BC%20%ED%99%9C%EC%9A%A9%ED%95%98%EC%97%AC%20CI%C2%B7CD%20%ED%99%98%EA%B2%BD%20%EA%B5%AC%EC%B6%95%ED%95%98%EA%B8%B0)
 - 🧨 [Redis 해킹당한 이야기](https://sungbin.dev/post/Redis%20%ED%95%B4%ED%82%B9%EB%8B%B9%ED%95%9C%20%EC%9D%B4%EC%95%BC%EA%B8%B0)
