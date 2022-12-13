@@ -37,7 +37,7 @@
 # 📗금
 - 수료
 
-Day26 (Online)
+# Day26 (Online)
 - production 빌드
 - github action 배포용 수정
 - elastic logic (or => and)
