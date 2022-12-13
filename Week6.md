@@ -36,3 +36,10 @@
 
 # 📗금
 - 수료
+
+Day26 (Online)
+- production 빌드
+- github action 배포용 수정
+- elastic logic (or => and)
+- web worker 적용 (FE)
+- 이외의 버그 수정
