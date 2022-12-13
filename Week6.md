@@ -42,5 +42,6 @@
 - github action 배포용 수정
 - elastic logic (or => and)
 - web worker 적용 (FE)
-- cursor 이동 문제 해결(FE)
+- 최근 검색어 keyboard hover 이벤트 수정
+- 최근 검색어 삭제 기능 추가
 - 이외의 버그 수정
