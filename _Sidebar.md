@@ -25,6 +25,7 @@
 - 💿 [Elasticsearch 데이터 백업하기](https://sungbin.dev/post/Elasticsearch%20%EB%B0%B1%EC%97%85%ED%95%98%EA%B8%B0%20(with%20Kibana))
 -  :point_right:[야 너두 할 수 있어! GitHub Actions!](https://velog.io/@top1506/%EC%95%BC-%EB%84%88%EB%91%90-%ED%95%A0-%EC%88%98-%EC%9E%88%EC%96%B4-GitHub-Actions)
 - 📕[외부 API를 이용한 DB 구축기](https://velog.io/@top1506/%EC%99%B8%EB%B6%80-API%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%9C-DB-%EA%B5%AC%EC%B6%95%EA%B8%B0-Feat.-Nestjs)
+- 🎨 [Web Worker로 D3.js 성능 개선하기](https://curse-flyingfish-d6b.notion.site/Web-Worker-D3-js-95a1dded6af6411fb927579b56ee2a14)
 ## 데모 시나리오
 - [Week2](https://github.com/boostcampwm-2022/web18-PRV/wiki/Week2-%EB%8D%B0%EB%AA%A8-%EC%8B%9C%EB%82%98%EB%A6%AC%EC%98%A4)
 ## 팀회고
